@@ -1,5 +1,5 @@
 // index.html을 고칠 때마다 C의 번호를 올린다. L은 폰트·엑셀 모듈·아이콘을 바꿀 때만 올린다.
-const C='shelf-v6',L='shelf-lib-1',I='shelf-covers-1',T='shelf-fonts-1',MAX=1500;
+const C='shelf-v7',L='shelf-lib-1',I='shelf-covers-1',T='shelf-fonts-1',MAX=1500;
 const CORE=['./','index.html','manifest.webmanifest'],LIB=['font.woff2','xlsx.full.min.js','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(Promise.all([
 caches.open(C).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'})))),
