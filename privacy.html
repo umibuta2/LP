@@ -1,0 +1,23 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#181310"><title>나의 음반장 개인정보처리방침</title>
+<style>@font-face{font-family:P;src:url(font.woff2) format("woff2");font-weight:45 920;font-display:swap}:root{color-scheme:dark}body{margin:0;background:#0d0b09;color:#f6f3f0;font:16px/1.75 P,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}main{max-width:680px;margin:auto;padding:48px 20px 80px}h1{font-size:30px;line-height:1.3;margin:0 0 8px;letter-spacing:-.02em}h2{font-size:19px;margin:36px 0 8px}p,ul{margin:8px 0}ul{padding-left:20px}a{color:#f5a00b}.sub{color:#a89e95}.btn{display:inline-block;margin:20px 0 4px;padding:10px 18px;border-radius:10px;background:#f5a00b;color:#1b1205;font-weight:700;text-decoration:none}</style>
+<main>
+<h1>개인정보처리방침</h1>
+<p class="sub">나의 음반장 · 시행일 2026년 12월 23일</p>
+<p>나의 음반장은 개인용 음반 관리 웹앱입니다. 운영자는 별도 서버를 두지 않으며, 사용자의 음반 기록이나 Google 계정 정보를 받거나 모으지 않습니다.</p>
+<h2>1. 저장하는 정보와 위치</h2>
+<ul><li><b>사용 중인 기기의 브라우저:</b> 음반 기록, 위시리스트, 화면 설정, 자켓 사진, 사용자가 입력한 Discogs 토큰과 Google 클라이언트 ID</li><li><b>사용자 본인의 Google Drive(동기화를 쓸 때만):</b> 음반장_sync.json(음반 기록과 위시리스트), 음반장_tracks.json(트랙 목록과 크레딧)</li></ul>
+<h2>2. Google 사용자 데이터</h2>
+<ul><li><b>접근 범위:</b> drive.file 권한만 요청합니다. 이 앱이 만든 파일만 읽고 쓸 수 있고, Drive의 다른 파일은 볼 수 없습니다.</li><li><b>사용 목적:</b> 사용자의 여러 기기에서 음반 목록을 맞추는 데만 씁니다.</li><li><b>보관:</b> 로그인 토큰은 열려 있는 브라우저 탭에만 두며 약 1시간 뒤 만료됩니다.</li><li><b>공유:</b> Google 사용자 데이터를 운영자나 제3자에게 보내지 않고, 광고나 AI 학습에 쓰지 않습니다.</li></ul>
+<p>Google API에서 받은 정보의 사용은 제한적 사용 요건을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 따릅니다.</p>
+<h2>3. 외부 서비스</h2>
+<p>기능을 쓸 때 브라우저가 아래 서비스에 직접 접속하며, 이때 IP 주소 같은 접속 정보가 각 서비스에 전달됩니다.</p>
+<ul><li>GitHub Pages: 앱 화면 제공</li><li>Google: 로그인, Drive 동기화, 명조 글꼴을 골랐을 때 글꼴 제공</li><li>Discogs: 음반 검색, 자켓, 시세. 검색어와 사용자의 Discogs 토큰이 전달됩니다.</li><li>Frankfurter: 환율 조회. 날짜와 통화가 전달됩니다.</li><li>jsDelivr: 글꼴 제공</li></ul>
+<p>이 앱은 방문 분석이나 광고 도구를 쓰지 않습니다.</p>
+<h2>4. 삭제와 권한 해제</h2>
+<ul><li>기기에 저장된 정보: 브라우저 설정에서 이 사이트의 데이터를 지웁니다.</li><li>동기화 파일: 본인의 Google Drive에서 위 두 파일을 지웁니다.</li><li>Google 권한: <a href="https://myaccount.google.com/connections">Google 계정의 연결된 앱</a>에서 해제합니다.</li></ul>
+<h2>5. 문의와 변경</h2>
+<p>문의: <span id="ask">이 앱의 GitHub 저장소 Issues</span></p>
+<p>내용이 바뀌면 이 페이지에 새 시행일과 함께 알립니다.</p>
+<p><a href="about.html">앱 소개</a></p>
+</main>
+<script>{const m=location.hostname.match(/^([^.]+)\.github\.io$/),r=location.pathname.split('/')[1],a=document.querySelector('#ask');if(m&&a){const u=`https://github.com/${m[1]}/${r&&!r.includes('.')?r:m[0]}/issues`;a.innerHTML='';const l=document.createElement('a');l.href=u;l.textContent=u;a.append(l)}}</script>
